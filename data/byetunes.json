@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 13164644,
         "digest": "sha256:c54193f3518b707988bb4769307650742721c284ab66c4d7173b37e52f15b373",
-        "download_count": 1699,
+        "download_count": 1710,
         "created_at": "2026-11-05T01:14:48Z",
         "updated_at": "2026-11-05T01:15:04Z",
         "browser_download_url": "https://github.com/EduAlexxis/ByeTunes/releases/download/v2.7/ByeTunes.ipa"
@@ -79,13 +79,13 @@
     "body": "Hi guys, here is the 2.7 update for ByeTunes. This one is mostly about playlists. You can now create real smart playlists that Music keeps up to date by itself, pin albums and artists, see your playlist folders, and set covers and descriptions for your playlists. There are also fixes for Apple Music matching, favorites and library safety.\r\n\r\n## Smart Playlists\r\n\r\n**New Smart Playlist** in the Playlists tab now opens an editor that works like the one in Music. You choose if songs must match all or any of your rules, add as many rules as you want, group them, and optionally limit the playlist to a number of songs. Rules can use Artist, Genre, Title, Album, Album Artist, Year, Plays and Favorite.\r\n\r\nThese are real smart playlists, not a fixed list of songs. When you inject a new song that fits the rules, Music adds it to the playlist on its own.\r\n\r\nSmart playlists that are already on your device now show up in the Playlists tab too. Open one to see its rules and the songs that match right now. Smart playlists you made with an older version can be converted with **Convert to Live Smart Playlist** (long-press them).\r\n\r\nThere is also a **Smart Playlist Files** row in the Playlists tab:\r\n\r\n- Save a smart playlist inside ByeTunes and add it back to a device later.\r\n- Export smart playlists to a file.\r\n- Import smart playlists from a file.\r\n- Import smart playlists straight from a `MediaLibrary.sqlitedb`.\r\n\r\n## Pinning\r\n\r\nYou can now pin albums, artists and smart playlists to Music, as well as playlists. Long-press them in the Albums, Artists and Playlists tabs, or use the **Pin** button inside a smart playlist. Pinned ones show a small pin.\r\n\r\nAll pins share the limit of six that Music has, and pinning closes the Music app first so it shows up properly.\r\n\r\n## Folders, Covers & Descriptions\r\n\r\nThe Playlists tab now shows your folders and the playlists inside them, and you can move playlists in and out of folders. Folder changes close the Music app first, like pins do.\r\n\r\nThe playlist screen now shows the playlist cover. Tap it to:\r\n\r\n- Generate a gradient cover.\r\n- Choose a photo.\r\n- Remove the cover and go back to the automatic collage.\r\n\r\nYou can also generate a cover when you create a new playlist. Playlists can have a description too.\r\n\r\n## Library Tools\r\n\r\n- **Add Favoriting Capabilities** prepares every song in your library so you can favorite it from the Music app. Use it for songs injected with an older version.\r\n- **Remove Ghost Songs** deletes the unplayable duplicates that could show up in Favorite Songs.\r\n- **Fix Missing Favorites** was also fixed. It no longer creates those unplayable duplicates.\r\n\r\n## On-Device Library & Queue\r\n\r\nSongs in the On-Device Library now show **LOSSLESS**, **HI-RES** and **E** badges.\r\n\r\nSongs the Apple Music lookup could not match now show a **NO MATCH** tag in the queue. Tap it to open the editor and search by hand.\r\n\r\n## Apple Music Matching\r\n\r\nArtist names with brackets were breaking the search so nothing was found. That is fixed.\r\n\r\nWhen the album name from the source does not match Apple's, a song can now still match if the title, artist and length agree. Standard versions are also preferred over instrumental, karaoke, live and similar versions.\r\n\r\n## Stability, Backups & Database Safety\r\n\r\nLibrary uploads are now checked before they replace your library, so a damaged database or a missing batch of songs no longer gets uploaded. Snapshot folders are visible in the Files app, and the database editor can export your database.\r\n\r\nCancel in the Library Tools repairs now works up until the library is uploaded.\r\n\r\nI also updated the device connection library to idevice 0.1.68. In my tests injecting a song got noticeably faster, from about 6 seconds to about 2.5 for a single song.\r\n\r\nThanks as always to everyone testing ByeTunes, sending logs and reporting what breaks. Hope you guys enjoy this update.\r\n",
     "reactions": {
       "url": "https://api.github.com/repos/EduAlexxis/ByeTunes/releases/434651186/reactions",
-      "total_count": 4,
+      "total_count": 5,
       "+1": 0,
       "-1": 0,
       "laugh": 0,
       "hooray": 0,
       "confused": 0,
-      "heart": 4,
+      "heart": 5,
       "rocket": 0,
       "eyes": 0
     }
@@ -159,7 +159,7 @@
         "state": "uploaded",
         "size": 15631495,
         "digest": "sha256:255147243f05d35ae94e7f01a9c7c8bda7ef7b1ef0542a1008c9355c3045034f",
-        "download_count": 2315,
+        "download_count": 2320,
         "created_at": "2026-10-12T13:12:32Z",
         "updated_at": "2026-10-12T13:12:34Z",
         "browser_download_url": "https://github.com/EduAlexxis/ByeTunes/releases/download/v2.6/ByeTunes.v2.6.-.Version.fix.ipa"
